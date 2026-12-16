@@ -75,7 +75,149 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "...": "Fields returned by the data source",
+  "results": [
+    {
+      "name": {
+        "suffix": "Jr",
+        "full_name": "R. Edward Pfiester Jr",
+        "last_name": "Pfiester",
+        "first_name": "R.",
+        "middle_name": "Edward"
+      },
+      "contact": {
+        "fax": "+1 555-0100",
+        "email": "name@example.com",
+        "phone": "+1 555-0100",
+        "address": {
+          "zip": "90039-3707",
+          "city": "Los Angeles",
+          "full": "R Edward Pfiester Jr A Law Corporation, 2000 Riverside Dr, Los Angeles, CA 90039-3707",
+          "state": "CA",
+          "country": "US",
+          "country_code": "US",
+          "organization": "R Edward Pfiester Jr A Law Corporation",
+          "street_lines": [
+            "2000 Riverside Dr"
+          ]
+        },
+        "website": "www.pfiesterlaw.com"
+      },
+      "license": {
+        "status": "Active",
+        "status_note": null,
+        "admission_date": "1973-01-02",
+        "secondary_status": null
+      },
+      "languages": {
+        "by_staff": [
+          "Spanish"
+        ],
+        "by_attorney": [
+          "Spanish"
+        ]
+      },
+      "bar_number": "55010",
+      "cla_member": true,
+      "law_school": {
+        "name": "Univ of Texas SOL",
+        "location": "Austin TX"
+      },
+      "profile_url": "https://apps.calbar.ca.gov/attorney/Licensee/Detail/55010",
+      "cla_sections": [
+        "Litigation"
+      ],
+      "consumer_alert": null,
+      "practice_areas": [
+        "Personal Injury"
+      ],
+      "search_listing": {
+        "city": "Los Angeles",
+        "listed_name": "Pfiester Jr, R. Edward",
+        "admission_month": "January 1973"
+      },
+      "license_history": [],
+      "state_bar_court_cases": [],
+      "certified_legal_specialties": []
+    },
+    {
+      "name": {
+        "suffix": "Jr",
+        "full_name": "Charles Edward Slyngstad Jr",
+        "last_name": "Slyngstad",
+        "first_name": "Charles",
+        "middle_name": "Edward"
+      },
+      "contact": {
+        "fax": "+1 555-0100",
+        "email": "name@example.com",
+        "phone": "+1 555-0100",
+        "address": {
+          "zip": "90071-2942",
+          "city": "Los Angeles",
+          "full": "Burke, Williams & Sorensen, LLP, 444 S Flower St Ste 4000, Los Angeles, CA 90071-2942",
+          "state": "CA",
+          "country": "US",
+          "country_code": "US",
+          "organization": "Burke",
+          "street_lines": [
+            "Williams & Sorensen",
+            "LLP",
+            "444 S Flower St Ste 4000"
+          ]
+        },
+        "website": "www.bwslaw.com"
+      },
+      "license": {
+        "status": "Active",
+        "status_note": null,
+        "admission_date": "1979-11-29",
+        "secondary_status": null
+      },
+      "languages": {
+        "by_staff": [
+          "Spanish"
+        ],
+        "by_attorney": []
+      },
+      "bar_number": "89103",
+      "cla_member": true,
+      "law_school": {
+        "name": "UC Hastings COL",
+        "location": "San Francisco CA"
+      },
+      "profile_url": "https://apps.calbar.ca.gov/attorney/Licensee/Detail/89103",
+      "cla_sections": [
+        "Labor & Employment",
+        "Litigation",
+        "Privacy Law"
+      ],
+      "consumer_alert": null,
+      "practice_areas": [
+        "Appellate Practice",
+        "Business Law",
+        "Commercial Law",
+        "Elder Law",
+        "Government"
+      ],
+      "search_listing": {
+        "city": "Los Angeles",
+        "listed_name": "Slyngstad Jr, Charles Edward",
+        "admission_month": "November 1979"
+      },
+      "license_history": [],
+      "state_bar_court_cases": [],
+      "certified_legal_specialties": [
+        {
+          "specialty": "Legal Malpractice Law",
+          "certified_by": "State Bar of California"
+        }
+      ]
+    }
+  ],
+  "count": 194517,
+  "page": 1,
+  "page_size": 2,
+  "total_pages": 97259,
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,
