@@ -44,7 +44,7 @@ Search licensed attorneys of the State Bar of California by bar number, name, lo
 
 - Endpoint: `GET https://api.dataguru.cc/api/v1/california/attorneys`
 - Price: $0.001 per record returned ($1.00 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/california-attorneys/
 - Documentation: https://dataguru.cc/documentation/california-attorneys/
 
